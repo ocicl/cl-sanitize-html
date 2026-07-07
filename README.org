@@ -4,7 +4,7 @@ A Common Lisp library for sanitizing HTML using OWASP-style policies
 
 |---------+------------------------------------------------------|
 | source  | git:https://github.com/atgreen/cl-sanitize-html.git |
-| commit  | e5cfbe2                                              |
+| commit  | 71fb57d                                              |
 | systems | sanitize-html                                        |
 |---------+------------------------------------------------------|
  
